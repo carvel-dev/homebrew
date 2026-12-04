@@ -1,23 +1,23 @@
 class Kapp < Formula
   desc "Kapp"
   homepage "https://carvel.dev/kapp/"
-  version "v0.66.2"
+  version "v0.66.3"
 
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/carvel-dev/kapp/releases/download/v0.66.2/kapp-darwin-arm64"
-      sha256 "80fedd817c6df60253ba73b1f3d15a87daba5d401113cd74b2332899036a5a93"
+      url "https://github.com/carvel-dev/kapp/releases/download/v0.66.3/kapp-darwin-arm64"
+      sha256 "aff52d7e503ccda0fdff355dee96094bd20620b3f064840ebcfae428dd362f93"
     else
-      url "https://github.com/carvel-dev/kapp/releases/download/v0.66.2/kapp-darwin-amd64"
-      sha256 "e93b89fbd1a15495725119bb4a0fd70b98efaa206532f9c8398ad4ad7a05c8aa"
+      url "https://github.com/carvel-dev/kapp/releases/download/v0.66.3/kapp-darwin-amd64"
+      sha256 "a9193ea7251f309082fe32f4763689ddc04cee5e00d5a61d6a9fe5ae99b23d9a"
     end
   elsif OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/carvel-dev/kapp/releases/download/v0.66.2/kapp-linux-arm64"
-      sha256 "3c2fc725afee527a0e38b4da55e41bdddf608d27a1ee830c29ba566132366fcb"
+      url "https://github.com/carvel-dev/kapp/releases/download/v0.66.3/kapp-linux-arm64"
+      sha256 "abe8120683ca8f59d7b8b4ddb65398431f8a71d0e0a5934351371fe02c7c8d85"
     else
-      url "https://github.com/carvel-dev/kapp/releases/download/v0.66.2/kapp-linux-amd64"
-      sha256 "48122dc249e48f8c92e2b3613fb4672950aaef2570248655fbede4c4d57b08a3"
+      url "https://github.com/carvel-dev/kapp/releases/download/v0.66.3/kapp-linux-amd64"
+      sha256 "b115e720875b6cb660922bfc7b5f29cc63a70e2847b457d0c8c7dc435130d1eb"
     end
   end
 
